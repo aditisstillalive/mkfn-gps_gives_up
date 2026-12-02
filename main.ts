@@ -8,7 +8,8 @@ const LIMIT = 200;
 
 // The GPS gives up by quietly redefining success, in its own flat prompt voice.
 // Revision 2: end on a small act of betrayal (criterion 2) instead of a neutral sign-off.
-const LINE = "Destination updated to your current location. You have arrived. Please rate your journey.";
+// Review: one escalating "where" beat in the device's voice before the punchline.
+const LINE = "Where are you. Where are you going. Where did you think this was going. Destination updated to your current location. You have arrived. Please rate your journey.";
 
 // Stock GPS jokes the brief marks down; the line must not lean on them.
 const STOCK = [/recalculat/i, /signal/i, /fastest route/i];
